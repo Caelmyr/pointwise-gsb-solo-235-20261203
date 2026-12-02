@@ -1,0 +1,16 @@
+name: eventloom-238
+services:
+  workbench:
+    build: .
+    image: eventloom:238
+    network_mode: bridge
+    init: true
+    ports:
+      - "127.0.0.1:${EVENTLOOM_HOST_PORT:-20638}:8080"
+    environment:
+      EVENTLOOM_DATA: /data
+      OPENBLAS_NUM_THREADS: '1'
+    volumes:
+      - event-image-library:/data
+volumes:
+  event-image-library:
