@@ -1,0 +1,41 @@
+{
+  "store_root": "/workspace/data/eventloom-library",
+  "workspace_id": "4281de606c0d479b871f0e8886c0ea4e",
+  "workspace_title": "Drum-layer layered forensic record - A-01 adopted front isolation filter (gsb_solo_235_3)",
+  "captures": {
+    "A-01_ev": "a7f20b0127af4725b56670758d02106a",
+    "A-01_png": "e54656be716d41ac96c09292f82a5686",
+    "B-02_ev": "4dfe2a97a2a045b9ad72c3723e497972",
+    "B-02_png": "f0daff2cf8fe4b15a151c5b5597cdd8e",
+    "A-11_ev": "f75e7a88fcf84152a160e1ca06d73e16",
+    "A-11_png": "34daf961be6341828c962564ca7e3a93",
+    "A-12_ev": "672ff53e61cc4a7ab9793a08915f4c28",
+    "A-12_png": "efd3cab5ab544b5d81b0339ff1165874",
+    "A-13_ev": "f8074892da6c45b991123e674029094e",
+    "A-13_png": "f46831d5452a4626ac60475eb74df469",
+    "B-21_ev": "c652aa43eb1d4d9188fa47b449c56db6",
+    "B-21_png": "11ccc917b0474329965c1b57b3ffdac8",
+    "B-22_ev": "c8f9e77fec0749c8bbe1adab68dab437",
+    "B-22_png": "d44efa9c942d450c98b2ac32379ccf04"
+  },
+  "forensic_result_id": "7b7261f063a742ec8ed83d888c28f6f5",
+  "motion_image_result_id": "30cd4e7942054bdeb104ae625cadbdd4",
+  "record_json": "/workspace/forensic/forensic_record_A-01.json",
+  "input_sha256": {
+    "A-12-isolation.png": "7ae6bf0c8a2d536272f76663f1b6fc135c80db4fa56922eb34aa4304b139eeba",
+    "B-21-isolation.png": "ed0767e3a25bcf81e7a0c4cc457578187ab130803ae71229364befbc1640e19b",
+    "drum-card.json": "a36d9196b56599dd44ac6ec5992c4aaa8376481eb44bc396a95f1e1e0908fb40",
+    "B-21-events.evjson": "bd8258c08568ff8498c6d256a3bc179333f3447397d0d3798323ce540ec4b4f6",
+    "A-12-events.evjson": "46c278fcfebc5f758df80d37f0664583659d6ac2b9e6b6a8015deb26136397d7",
+    "A-11-isolation.png": "dd173c6e77bedba91e3566547bf3825667df263a960f77d9a61be5e45e223f16",
+    "B-22-isolation.png": "314fde413001a1a3c20e9fc1ac404c10421f5c4ca73b514193a7538c63e811c5",
+    "A-01-events.evjson": "be8adce24aa3715381e0c2ae5bebc7b1f9e615325e1ad81f352563b4a7e4faef",
+    "B-02-events.evjson": "94990b027fbbece9a14779a007a2ee4486a7d433afe0d0df73f38a7a2432d31a",
+    "B-22-events.evjson": "25e40780f470f01fe708bd5aefadae0ef8fdb161adb846fca9a50cecb50e17d6",
+    "A-13-events.evjson": "6d009b41a08c8f6691073719e837e3724eba67eb00755a6f32ed43d06e50656f",
+    "A-11-events.evjson": "51c41c037bf351a1180b14d1c27b1816a08d4f5663308039bef67c4e5a7c6f11",
+    "A-13-isolation.png": "ddaa6b69120159a12c8d8968c241d6668761ab7a7ed08ae600bc2f1dc576a0ca",
+    "A-01-isolation.png": "478801ad8947eb009266623a12defdbcc7bd5ede62f4e4a4150b5146ff69f736",
+    "B-02-isolation.png": "c42afb86cc0e31e957143e06a35b2bb0c92616e15953db9577e71e8ccf3040e9"
+  }
+}

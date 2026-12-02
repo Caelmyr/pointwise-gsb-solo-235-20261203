@@ -1,0 +1,1061 @@
+{
+  "record_id": "DLR-A01-FRONT-235_3",
+  "title_zh": "鼓层分层取证单：采信 A-01 前鼓隔离滤片与同次混合事件",
+  "issued_for": "Known-motion compensated event image layered forensic workbench (EventLoom)",
+  "chosen_group": "A-01",
+  "chosen_filter": "A-01-isolation.png",
+  "isolated_drum_signed_absolutely": "front",
+  "same_session_mixed_events": "A-01-events.evjson",
+  "exercise_line_y": 3,
+  "cells_per_turn": 8,
+  "tick_log_step": 0.2,
+  "tick_domain": [
+    -6,
+    0
+  ],
+  "lamp_linear_code": 200,
+  "code_tolerance_codes": 0.5,
+  "encoder_convention": "source drum column at detector x = (x - displacement_px) mod 8",
+  "a01_encoder_readings": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      100,
+      1,
+      -1
+    ],
+    [
+      200,
+      2,
+      -2
+    ],
+    [
+      300,
+      3,
+      -3
+    ],
+    [
+      400,
+      0,
+      0
+    ]
+  ],
+  "certified_front_ticks_F": [
+    -4,
+    -2,
+    -3,
+    -2,
+    -5,
+    -3,
+    -2,
+    -4
+  ],
+  "certified_front_logT": [
+    -0.8,
+    -0.4,
+    -0.6,
+    -0.4,
+    -1.0,
+    -0.6,
+    -0.4,
+    -0.8
+  ],
+  "a01_only_back_family": {
+    "shape_S": [
+      -4,
+      -6,
+      -3,
+      -5,
+      -4,
+      -2,
+      -5,
+      -3
+    ],
+    "global_offset_k": [
+      0,
+      1,
+      2
+    ],
+    "patterns": [
+      [
+        -4,
+        -6,
+        -3,
+        -5,
+        -4,
+        -2,
+        -5,
+        -3
+      ],
+      [
+        -3,
+        -5,
+        -2,
+        -4,
+        -3,
+        -1,
+        -4,
+        -2
+      ],
+      [
+        -2,
+        -4,
+        -1,
+        -3,
+        -2,
+        0,
+        -3,
+        -1
+      ]
+    ],
+    "per_cell_ranges_ticks": [
+      {
+        "cell": 0,
+        "min_tick": -4,
+        "max_tick": -2,
+        "values": [
+          -4,
+          -3,
+          -2
+        ],
+        "fixed": false,
+        "log_range": [
+          -0.8,
+          -0.4
+        ],
+        "transmittance_range": [
+          0.4493,
+          0.6703
+        ]
+      },
+      {
+        "cell": 1,
+        "min_tick": -6,
+        "max_tick": -4,
+        "values": [
+          -6,
+          -5,
+          -4
+        ],
+        "fixed": false,
+        "log_range": [
+          -1.2,
+          -0.8
+        ],
+        "transmittance_range": [
+          0.3012,
+          0.4493
+        ]
+      },
+      {
+        "cell": 2,
+        "min_tick": -3,
+        "max_tick": -1,
+        "values": [
+          -3,
+          -2,
+          -1
+        ],
+        "fixed": false,
+        "log_range": [
+          -0.6,
+          -0.2
+        ],
+        "transmittance_range": [
+          0.5488,
+          0.8187
+        ]
+      },
+      {
+        "cell": 3,
+        "min_tick": -5,
+        "max_tick": -3,
+        "values": [
+          -5,
+          -4,
+          -3
+        ],
+        "fixed": false,
+        "log_range": [
+          -1.0,
+          -0.6
+        ],
+        "transmittance_range": [
+          0.3679,
+          0.5488
+        ]
+      },
+      {
+        "cell": 4,
+        "min_tick": -4,
+        "max_tick": -2,
+        "values": [
+          -4,
+          -3,
+          -2
+        ],
+        "fixed": false,
+        "log_range": [
+          -0.8,
+          -0.4
+        ],
+        "transmittance_range": [
+          0.4493,
+          0.6703
+        ]
+      },
+      {
+        "cell": 5,
+        "min_tick": -2,
+        "max_tick": 0,
+        "values": [
+          -2,
+          -1,
+          0
+        ],
+        "fixed": false,
+        "log_range": [
+          -0.4,
+          0.0
+        ],
+        "transmittance_range": [
+          0.6703,
+          1.0
+        ]
+      },
+      {
+        "cell": 6,
+        "min_tick": -5,
+        "max_tick": -3,
+        "values": [
+          -5,
+          -4,
+          -3
+        ],
+        "fixed": false,
+        "log_range": [
+          -1.0,
+          -0.6
+        ],
+        "transmittance_range": [
+          0.3679,
+          0.5488
+        ]
+      },
+      {
+        "cell": 7,
+        "min_tick": -3,
+        "max_tick": -1,
+        "values": [
+          -3,
+          -2,
+          -1
+        ],
+        "fixed": false,
+        "log_range": [
+          -0.6,
+          -0.2
+        ],
+        "transmittance_range": [
+          0.5488,
+          0.8187
+        ]
+      }
+    ]
+  },
+  "cross_set_comparison_B02": {
+    "group": "B-02",
+    "isolated_drum": "back",
+    "anchors": {
+      "B[0]": -4,
+      "B[3]": -5
+    },
+    "certified_back_ticks_B": [
+      -4,
+      -6,
+      -3,
+      -5,
+      -4,
+      -2,
+      -5,
+      -3
+    ],
+    "b02_front_family_offsets_eps": [
+      -1,
+      0,
+      1,
+      2
+    ],
+    "rule": "separate acquisition; compared set-by-set, never merged into the A-01 record",
+    "common_pair": {
+      "F": [
+        -4,
+        -2,
+        -3,
+        -2,
+        -5,
+        -3,
+        -2,
+        -4
+      ],
+      "B": [
+        -4,
+        -6,
+        -3,
+        -5,
+        -4,
+        -2,
+        -5,
+        -3
+      ]
+    },
+    "exact_raw_replay": {
+      "A-01": {
+        "group": "A-01",
+        "predicted_event_count": 592,
+        "actual_event_count": 592,
+        "exact_multiset_match": true,
+        "predicted_minus_actual_kinds": 0,
+        "actual_minus_predicted_kinds": 0,
+        "missing_examples": [],
+        "extra_examples": []
+      },
+      "B-02": {
+        "group": "B-02",
+        "predicted_event_count": 592,
+        "actual_event_count": 592,
+        "exact_multiset_match": true,
+        "predicted_minus_actual_kinds": 0,
+        "actual_minus_predicted_kinds": 0,
+        "missing_examples": [],
+        "extra_examples": []
+      },
+      "A-11": {
+        "group": "A-11",
+        "predicted_event_count": 624,
+        "actual_event_count": 624,
+        "exact_multiset_match": true,
+        "predicted_minus_actual_kinds": 0,
+        "actual_minus_predicted_kinds": 0,
+        "missing_examples": [],
+        "extra_examples": []
+      },
+      "B-21": {
+        "group": "B-21",
+        "predicted_event_count": 624,
+        "actual_event_count": 624,
+        "exact_multiset_match": true,
+        "predicted_minus_actual_kinds": 0,
+        "actual_minus_predicted_kinds": 0,
+        "missing_examples": [],
+        "extra_examples": []
+      }
+    }
+  },
+  "zero_trigger_covered_steps_A01": [
+    {
+      "t_us": 100,
+      "x": 3,
+      "dF": -1,
+      "dB": 1,
+      "note": "front F3->F2 one OFF cancels back B3->B4 one ON"
+    },
+    {
+      "t_us": 400,
+      "x": 0,
+      "dF": -1,
+      "dB": 1,
+      "note": "return switch F5->F0 OFF cancels B3->B0 ON"
+    },
+    {
+      "t_us": 400,
+      "x": 2,
+      "dF": 1,
+      "dB": -1,
+      "note": "return switch F7->F2 ON cancels B5->B2 OFF"
+    }
+  ],
+  "return_verification": {
+    "A-11": {
+      "n_match": 32,
+      "n_conflict": 0,
+      "conflicts": [],
+      "missing_intervals_us": [],
+      "photo_checks": [
+        {
+          "x": 1,
+          "detector_y_strip": 0,
+          "code": 134,
+          "measured_tick": -2,
+          "photo_phase_row": 0,
+          "phase_time": 0,
+          "disp": 0,
+          "source_col": 1,
+          "pair_tick_here": -2,
+          "photo_matches_pair": true
+        },
+        {
+          "x": 4,
+          "detector_y_strip": 0,
+          "code": 74,
+          "measured_tick": -5,
+          "photo_phase_row": 0,
+          "phase_time": 0,
+          "disp": 0,
+          "source_col": 4,
+          "pair_tick_here": -5,
+          "photo_matches_pair": true
+        }
+      ]
+    },
+    "A-12": {
+      "n_match": 16,
+      "n_conflict": 16,
+      "conflicts": [
+        {
+          "t_us": 210,
+          "x": 0,
+          "y": 3,
+          "predicted_signed_ticks": 2,
+          "predicted_crossings": 2,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 3,
+          "observed_raw_polarity_counts": {
+            "1": 3,
+            "-1": 0
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 1,
+          "y": 3,
+          "predicted_signed_ticks": 0,
+          "predicted_crossings": 0,
+          "predicted_polarity": 0,
+          "observed_signed_sum": -1,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 1
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 2,
+          "y": 3,
+          "predicted_signed_ticks": 1,
+          "predicted_crossings": 1,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 2,
+          "observed_raw_polarity_counts": {
+            "1": 2,
+            "-1": 0
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 3,
+          "y": 3,
+          "predicted_signed_ticks": 0,
+          "predicted_crossings": 0,
+          "predicted_polarity": 0,
+          "observed_signed_sum": -1,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 1
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 4,
+          "y": 3,
+          "predicted_signed_ticks": -2,
+          "predicted_crossings": 2,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -1,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 1
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 5,
+          "y": 3,
+          "predicted_signed_ticks": 1,
+          "predicted_crossings": 1,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 0,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 0
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 6,
+          "y": 3,
+          "predicted_signed_ticks": 2,
+          "predicted_crossings": 2,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 3,
+          "observed_raw_polarity_counts": {
+            "1": 3,
+            "-1": 0
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 7,
+          "y": 3,
+          "predicted_signed_ticks": -4,
+          "predicted_crossings": 4,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -5,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 5
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 315,
+          "x": 0,
+          "y": 3,
+          "predicted_signed_ticks": -3,
+          "predicted_crossings": 3,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -4,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 4
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 315,
+          "x": 1,
+          "y": 3,
+          "predicted_signed_ticks": -1,
+          "predicted_crossings": 1,
+          "predicted_polarity": -1,
+          "observed_signed_sum": 0,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 0
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 315,
+          "x": 2,
+          "y": 3,
+          "predicted_signed_ticks": 4,
+          "predicted_crossings": 4,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 3,
+          "observed_raw_polarity_counts": {
+            "1": 3,
+            "-1": 0
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 315,
+          "x": 3,
+          "y": 3,
+          "predicted_signed_ticks": -2,
+          "predicted_crossings": 2,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -1,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 1
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 315,
+          "x": 4,
+          "y": 3,
+          "predicted_signed_ticks": 2,
+          "predicted_crossings": 2,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 1,
+          "observed_raw_polarity_counts": {
+            "1": 1,
+            "-1": 0
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 315,
+          "x": 5,
+          "y": 3,
+          "predicted_signed_ticks": -3,
+          "predicted_crossings": 3,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -2,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 2
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 315,
+          "x": 6,
+          "y": 3,
+          "predicted_signed_ticks": -3,
+          "predicted_crossings": 3,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -4,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 4
+          },
+          "event_file": "A-12-events.evjson"
+        },
+        {
+          "t_us": 315,
+          "x": 7,
+          "y": 3,
+          "predicted_signed_ticks": 6,
+          "predicted_crossings": 6,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 7,
+          "observed_raw_polarity_counts": {
+            "1": 7,
+            "-1": 0
+          },
+          "event_file": "A-12-events.evjson"
+        }
+      ],
+      "missing_intervals_us": [],
+      "photo_checks": [
+        {
+          "x": 1,
+          "detector_y_strip": 0,
+          "code": 134,
+          "measured_tick": -2,
+          "photo_phase_row": 0,
+          "phase_time": 0,
+          "disp": 0,
+          "source_col": 1,
+          "pair_tick_here": -2,
+          "photo_matches_pair": true
+        },
+        {
+          "x": 4,
+          "detector_y_strip": 0,
+          "code": 74,
+          "measured_tick": -5,
+          "photo_phase_row": 0,
+          "phase_time": 0,
+          "disp": 0,
+          "source_col": 4,
+          "pair_tick_here": -5,
+          "photo_matches_pair": true
+        }
+      ]
+    },
+    "A-13": {
+      "n_match": 16,
+      "n_conflict": 0,
+      "conflicts": [],
+      "missing_intervals_us": [
+        [
+          210,
+          211
+        ],
+        [
+          315,
+          316
+        ]
+      ],
+      "photo_checks": [
+        {
+          "x": 1,
+          "detector_y_strip": 0,
+          "code": 134,
+          "measured_tick": -2,
+          "photo_phase_row": 0,
+          "phase_time": 0,
+          "disp": 0,
+          "source_col": 1,
+          "pair_tick_here": -2,
+          "photo_matches_pair": true
+        },
+        {
+          "x": 4,
+          "detector_y_strip": 0,
+          "code": 74,
+          "measured_tick": -5,
+          "photo_phase_row": 0,
+          "phase_time": 0,
+          "disp": 0,
+          "source_col": 4,
+          "pair_tick_here": -5,
+          "photo_matches_pair": true
+        }
+      ]
+    },
+    "B-21": {
+      "n_match": 32,
+      "n_conflict": 0,
+      "conflicts": [],
+      "missing_intervals_us": [],
+      "photo_checks": [
+        {
+          "x": 0,
+          "detector_y_strip": 0,
+          "code": 90,
+          "measured_tick": -4,
+          "photo_phase_row": 0,
+          "phase_time": 0,
+          "disp": 1,
+          "source_col": 7,
+          "pair_tick_here": -3,
+          "photo_matches_pair": false
+        },
+        {
+          "x": 3,
+          "detector_y_strip": 0,
+          "code": 74,
+          "measured_tick": -5,
+          "photo_phase_row": 0,
+          "phase_time": 0,
+          "disp": 1,
+          "source_col": 2,
+          "pair_tick_here": -3,
+          "photo_matches_pair": false
+        }
+      ]
+    },
+    "B-22": {
+      "n_match": 16,
+      "n_conflict": 16,
+      "conflicts": [
+        {
+          "t_us": 210,
+          "x": 0,
+          "y": 3,
+          "predicted_signed_ticks": 2,
+          "predicted_crossings": 2,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 1,
+          "observed_raw_polarity_counts": {
+            "1": 1,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 1,
+          "y": 3,
+          "predicted_signed_ticks": 0,
+          "predicted_crossings": 0,
+          "predicted_polarity": 0,
+          "observed_signed_sum": 1,
+          "observed_raw_polarity_counts": {
+            "1": 1,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 2,
+          "y": 3,
+          "predicted_signed_ticks": 1,
+          "predicted_crossings": 1,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 0,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 3,
+          "y": 3,
+          "predicted_signed_ticks": 0,
+          "predicted_crossings": 0,
+          "predicted_polarity": 0,
+          "observed_signed_sum": 1,
+          "observed_raw_polarity_counts": {
+            "1": 1,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 4,
+          "y": 3,
+          "predicted_signed_ticks": -2,
+          "predicted_crossings": 2,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -3,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 3
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 5,
+          "y": 3,
+          "predicted_signed_ticks": 1,
+          "predicted_crossings": 1,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 2,
+          "observed_raw_polarity_counts": {
+            "1": 2,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 6,
+          "y": 3,
+          "predicted_signed_ticks": 2,
+          "predicted_crossings": 2,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 1,
+          "observed_raw_polarity_counts": {
+            "1": 1,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 210,
+          "x": 7,
+          "y": 3,
+          "predicted_signed_ticks": -4,
+          "predicted_crossings": 4,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -3,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 3
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 400,
+          "x": 0,
+          "y": 3,
+          "predicted_signed_ticks": 2,
+          "predicted_crossings": 2,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 3,
+          "observed_raw_polarity_counts": {
+            "1": 3,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 400,
+          "x": 1,
+          "y": 3,
+          "predicted_signed_ticks": 2,
+          "predicted_crossings": 2,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 1,
+          "observed_raw_polarity_counts": {
+            "1": 1,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 400,
+          "x": 2,
+          "y": 3,
+          "predicted_signed_ticks": -5,
+          "predicted_crossings": 5,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -4,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 4
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 400,
+          "x": 3,
+          "y": 3,
+          "predicted_signed_ticks": 3,
+          "predicted_crossings": 3,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 2,
+          "observed_raw_polarity_counts": {
+            "1": 2,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 400,
+          "x": 4,
+          "y": 3,
+          "predicted_signed_ticks": -5,
+          "predicted_crossings": 5,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -4,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 4
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 400,
+          "x": 5,
+          "y": 3,
+          "predicted_signed_ticks": 2,
+          "predicted_crossings": 2,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 1,
+          "observed_raw_polarity_counts": {
+            "1": 1,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 400,
+          "x": 6,
+          "y": 3,
+          "predicted_signed_ticks": 5,
+          "predicted_crossings": 5,
+          "predicted_polarity": 1,
+          "observed_signed_sum": 6,
+          "observed_raw_polarity_counts": {
+            "1": 6,
+            "-1": 0
+          },
+          "event_file": "B-22-events.evjson"
+        },
+        {
+          "t_us": 400,
+          "x": 7,
+          "y": 3,
+          "predicted_signed_ticks": -4,
+          "predicted_crossings": 4,
+          "predicted_polarity": -1,
+          "observed_signed_sum": -5,
+          "observed_raw_polarity_counts": {
+            "1": 0,
+            "-1": 5
+          },
+          "event_file": "B-22-events.evjson"
+        }
+      ],
+      "missing_intervals_us": [],
+      "photo_checks": [
+        {
+          "x": 0,
+          "detector_y_strip": 0,
+          "code": 90,
+          "measured_tick": -4,
+          "photo_phase_row": 0,
+          "phase_time": 0,
+          "disp": 1,
+          "source_col": 7,
+          "pair_tick_here": -3,
+          "photo_matches_pair": false
+        },
+        {
+          "x": 3,
+          "detector_y_strip": 0,
+          "code": 74,
+          "measured_tick": -5,
+          "photo_phase_row": 0,
+          "phase_time": 0,
+          "disp": 1,
+          "source_col": 2,
+          "pair_tick_here": -3,
+          "photo_matches_pair": false
+        }
+      ]
+    }
+  },
+  "a12_attribution": "A-12 conflicts explained by altered back shape B'=B*+e+k, e=[+1,0,+1,0,+1,0,+1,0], k in {0,1,2}; exact 640/640 raw replay; front stays F*.",
+  "a13_unresolved": "switches at t=210 and t=315 covered by missing_intervals [210,211],[315,316]; 16 y=3 coordinates unknown, forecast only.",
+  "b_track_photo_phase_caveat": "B-21/B-22 reused B-02 witness pixels; literal T1 row-0 phase mapping yields zero CSP solutions at every phase; A-line photos align at df=0.",
+  "artifacts": {
+    "map1_front_layer_A01.png": {
+      "path": "/workspace/forensic/map1_front_layer_A01.png",
+      "sha256": "47ddacb3ded19394861d0344d73624d7e3399d428d5f77c8dbc783f9711f9581"
+    },
+    "map2_back_layer_A01.png": {
+      "path": "/workspace/forensic/map2_back_layer_A01.png",
+      "sha256": "c7ab1c15c52d71c9974d49791dba49cacc86254c4826c4d180b534c7b8b4f07a"
+    },
+    "fig3_opening_step_reconciliation.png": {
+      "path": "/workspace/forensic/fig3_opening_step_reconciliation.png",
+      "sha256": "d773b4b7351988239b5e38821dc285478b1b1f7291d7b68dae1f56f757f832a8"
+    },
+    "fig4_return_verification.png": {
+      "path": "/workspace/forensic/fig4_return_verification.png",
+      "sha256": "1d1aa9dc47e1dd3daef1895a0c4455d8f2323b10f89c254901fe0691a6fb70c3"
+    },
+    "stage1_opening_solve.json": {
+      "path": "/workspace/forensic/stage1_opening_solve.json",
+      "sha256": "033a77efd10ae7e53da103169f52bcb7e4b5908ed253ade936bbb2ccf5e90c76"
+    },
+    "stage2_return_verification.json": {
+      "path": "/workspace/forensic/stage2_return_verification.json",
+      "sha256": "08e50d0690084407fef2df375b3e46e04d39b5a42aaafdd77bce202d93023b14"
+    },
+    "deep_checks.json": {
+      "path": "/workspace/forensic/deep_checks.json",
+      "sha256": "8317a286966bb36dcb6c457fa2a13f73b42f5ff526cfa37849523fe1350d39de"
+    },
+    "deep_checks.log": {
+      "path": "/workspace/forensic/deep_checks.log",
+      "sha256": "d5d0458dbbd58ca8db01a5c1a4643869cafdab448bcd65139a4e91465ddebd93"
+    },
+    "drum-layer-forensic-record_A-01.md": {
+      "path": "/workspace/forensic/drum-layer-forensic-record_A-01.md",
+      "sha256": null
+    }
+  },
+  "input_sha256": {
+    "A-12-isolation.png": "7ae6bf0c8a2d536272f76663f1b6fc135c80db4fa56922eb34aa4304b139eeba",
+    "B-21-isolation.png": "ed0767e3a25bcf81e7a0c4cc457578187ab130803ae71229364befbc1640e19b",
+    "drum-card.json": "a36d9196b56599dd44ac6ec5992c4aaa8376481eb44bc396a95f1e1e0908fb40",
+    "B-21-events.evjson": "bd8258c08568ff8498c6d256a3bc179333f3447397d0d3798323ce540ec4b4f6",
+    "A-12-events.evjson": "46c278fcfebc5f758df80d37f0664583659d6ac2b9e6b6a8015deb26136397d7",
+    "A-11-isolation.png": "dd173c6e77bedba91e3566547bf3825667df263a960f77d9a61be5e45e223f16",
+    "B-22-isolation.png": "314fde413001a1a3c20e9fc1ac404c10421f5c4ca73b514193a7538c63e811c5",
+    "A-01-events.evjson": "be8adce24aa3715381e0c2ae5bebc7b1f9e615325e1ad81f352563b4a7e4faef",
+    "B-02-events.evjson": "94990b027fbbece9a14779a007a2ee4486a7d433afe0d0df73f38a7a2432d31a",
+    "B-22-events.evjson": "25e40780f470f01fe708bd5aefadae0ef8fdb161adb846fca9a50cecb50e17d6",
+    "A-13-events.evjson": "6d009b41a08c8f6691073719e837e3724eba67eb00755a6f32ed43d06e50656f",
+    "A-11-events.evjson": "51c41c037bf351a1180b14d1c27b1816a08d4f5663308039bef67c4e5a7c6f11",
+    "A-13-isolation.png": "ddaa6b69120159a12c8d8968c241d6668761ab7a7ed08ae600bc2f1dc576a0ca",
+    "A-01-isolation.png": "478801ad8947eb009266623a12defdbcc7bd5ede62f4e4a4150b5146ff69f736",
+    "B-02-isolation.png": "c42afb86cc0e31e957143e06a35b2bb0c92616e15953db9577e71e8ccf3040e9"
+  },
+  "solver": "analysis/drum_forensics.py exhaustive integer CSP (interval propagation + MRV DFS, complete enumeration); analysis/analyze_stage1.py; analysis/verify_returns.py; analysis/deep_checks.py; analysis/make_figures.py"
+}

@@ -1,0 +1,3501 @@
+{
+  "A-11": {
+    "group": "A-11",
+    "isolated_drum": "front",
+    "evjson": "A-11-events.evjson",
+    "isolated_photo": "A-11-isolation.png",
+    "encoder_readings": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        80,
+        2,
+        -1
+      ],
+      [
+        210,
+        3,
+        -2
+      ],
+      [
+        315,
+        1,
+        -3
+      ],
+      [
+        400,
+        0,
+        1
+      ]
+    ],
+    "missing_intervals_us": [],
+    "pair_used": {
+      "front": [
+        -4,
+        -2,
+        -3,
+        -2,
+        -5,
+        -3,
+        -2,
+        -4
+      ],
+      "back": [
+        -4,
+        -6,
+        -3,
+        -5,
+        -4,
+        -2,
+        -5,
+        -3
+      ]
+    },
+    "n_coordinate_checks": 32,
+    "n_match": 32,
+    "n_conflict": 0,
+    "conflicts": [],
+    "photo_checks": [
+      {
+        "x": 1,
+        "detector_y_strip": 0,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 0,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 1,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 1,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 2,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 2,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 3,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 3,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 4,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 4,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 5,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 5,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 6,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 6,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 7,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 7,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      }
+    ],
+    "grid_rows": [
+      {
+        "t": 80,
+        "x": 0,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 1,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 2,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 3,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 4,
+        "predicted_signed": 5,
+        "observed_signed": 5,
+        "raw": {
+          "1": 5,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 5,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 6,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 7,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 0,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 1,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 2,
+        "predicted_signed": 1,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 3,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 4,
+        "predicted_signed": -2,
+        "observed_signed": -2,
+        "raw": {
+          "1": 0,
+          "-1": 2
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 5,
+        "predicted_signed": 1,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 6,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 7,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 0,
+        "predicted_signed": -3,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 1,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 2,
+        "predicted_signed": 4,
+        "observed_signed": 4,
+        "raw": {
+          "1": 4,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 3,
+        "predicted_signed": -2,
+        "observed_signed": -2,
+        "raw": {
+          "1": 0,
+          "-1": 2
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 4,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 5,
+        "predicted_signed": -3,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 6,
+        "predicted_signed": -3,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 7,
+        "predicted_signed": 6,
+        "observed_signed": 6,
+        "raw": {
+          "1": 6,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 0,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 1,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 2,
+        "predicted_signed": -5,
+        "observed_signed": -5,
+        "raw": {
+          "1": 0,
+          "-1": 5
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 3,
+        "predicted_signed": 3,
+        "observed_signed": 3,
+        "raw": {
+          "1": 3,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 4,
+        "predicted_signed": -5,
+        "observed_signed": -5,
+        "raw": {
+          "1": 0,
+          "-1": 5
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 5,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 6,
+        "predicted_signed": 5,
+        "observed_signed": 5,
+        "raw": {
+          "1": 5,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 7,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      }
+    ]
+  },
+  "A-12": {
+    "group": "A-12",
+    "isolated_drum": "front",
+    "evjson": "A-12-events.evjson",
+    "isolated_photo": "A-12-isolation.png",
+    "encoder_readings": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        80,
+        2,
+        -1
+      ],
+      [
+        210,
+        3,
+        -2
+      ],
+      [
+        315,
+        1,
+        -3
+      ],
+      [
+        400,
+        0,
+        1
+      ]
+    ],
+    "missing_intervals_us": [],
+    "pair_used": {
+      "front": [
+        -4,
+        -2,
+        -3,
+        -2,
+        -5,
+        -3,
+        -2,
+        -4
+      ],
+      "back": [
+        -4,
+        -6,
+        -3,
+        -5,
+        -4,
+        -2,
+        -5,
+        -3
+      ]
+    },
+    "n_coordinate_checks": 32,
+    "n_match": 16,
+    "n_conflict": 16,
+    "conflicts": [
+      {
+        "t_us": 210,
+        "x": 0,
+        "y": 3,
+        "predicted_signed_ticks": 2,
+        "predicted_crossings": 2,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 3,
+        "observed_raw_polarity_counts": {
+          "1": 3,
+          "-1": 0
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 1,
+        "y": 3,
+        "predicted_signed_ticks": 0,
+        "predicted_crossings": 0,
+        "predicted_polarity": 0,
+        "observed_signed_sum": -1,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 1
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 2,
+        "y": 3,
+        "predicted_signed_ticks": 1,
+        "predicted_crossings": 1,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 2,
+        "observed_raw_polarity_counts": {
+          "1": 2,
+          "-1": 0
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 3,
+        "y": 3,
+        "predicted_signed_ticks": 0,
+        "predicted_crossings": 0,
+        "predicted_polarity": 0,
+        "observed_signed_sum": -1,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 1
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 4,
+        "y": 3,
+        "predicted_signed_ticks": -2,
+        "predicted_crossings": 2,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -1,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 1
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 5,
+        "y": 3,
+        "predicted_signed_ticks": 1,
+        "predicted_crossings": 1,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 0,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 0
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 6,
+        "y": 3,
+        "predicted_signed_ticks": 2,
+        "predicted_crossings": 2,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 3,
+        "observed_raw_polarity_counts": {
+          "1": 3,
+          "-1": 0
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 7,
+        "y": 3,
+        "predicted_signed_ticks": -4,
+        "predicted_crossings": 4,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -5,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 5
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 315,
+        "x": 0,
+        "y": 3,
+        "predicted_signed_ticks": -3,
+        "predicted_crossings": 3,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -4,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 4
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 315,
+        "x": 1,
+        "y": 3,
+        "predicted_signed_ticks": -1,
+        "predicted_crossings": 1,
+        "predicted_polarity": -1,
+        "observed_signed_sum": 0,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 0
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 315,
+        "x": 2,
+        "y": 3,
+        "predicted_signed_ticks": 4,
+        "predicted_crossings": 4,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 3,
+        "observed_raw_polarity_counts": {
+          "1": 3,
+          "-1": 0
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 315,
+        "x": 3,
+        "y": 3,
+        "predicted_signed_ticks": -2,
+        "predicted_crossings": 2,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -1,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 1
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 315,
+        "x": 4,
+        "y": 3,
+        "predicted_signed_ticks": 2,
+        "predicted_crossings": 2,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 1,
+        "observed_raw_polarity_counts": {
+          "1": 1,
+          "-1": 0
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 315,
+        "x": 5,
+        "y": 3,
+        "predicted_signed_ticks": -3,
+        "predicted_crossings": 3,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -2,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 2
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 315,
+        "x": 6,
+        "y": 3,
+        "predicted_signed_ticks": -3,
+        "predicted_crossings": 3,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -4,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 4
+        },
+        "event_file": "A-12-events.evjson"
+      },
+      {
+        "t_us": 315,
+        "x": 7,
+        "y": 3,
+        "predicted_signed_ticks": 6,
+        "predicted_crossings": 6,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 7,
+        "observed_raw_polarity_counts": {
+          "1": 7,
+          "-1": 0
+        },
+        "event_file": "A-12-events.evjson"
+      }
+    ],
+    "photo_checks": [
+      {
+        "x": 1,
+        "detector_y_strip": 0,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 0,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 1,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 1,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 2,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 2,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 3,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 3,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 4,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 4,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 5,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 5,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 6,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 6,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 7,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 7,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      }
+    ],
+    "grid_rows": [
+      {
+        "t": 80,
+        "x": 0,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 1,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 2,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 3,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 4,
+        "predicted_signed": 5,
+        "observed_signed": 5,
+        "raw": {
+          "1": 5,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 5,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 6,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 7,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 0,
+        "predicted_signed": 2,
+        "observed_signed": 3,
+        "raw": {
+          "1": 3,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 1,
+        "predicted_signed": 0,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 2,
+        "predicted_signed": 1,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 3,
+        "predicted_signed": 0,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 4,
+        "predicted_signed": -2,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 5,
+        "predicted_signed": 1,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 6,
+        "predicted_signed": 2,
+        "observed_signed": 3,
+        "raw": {
+          "1": 3,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 7,
+        "predicted_signed": -4,
+        "observed_signed": -5,
+        "raw": {
+          "1": 0,
+          "-1": 5
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 315,
+        "x": 0,
+        "predicted_signed": -3,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 315,
+        "x": 1,
+        "predicted_signed": -1,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 315,
+        "x": 2,
+        "predicted_signed": 4,
+        "observed_signed": 3,
+        "raw": {
+          "1": 3,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 315,
+        "x": 3,
+        "predicted_signed": -2,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 315,
+        "x": 4,
+        "predicted_signed": 2,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 315,
+        "x": 5,
+        "predicted_signed": -3,
+        "observed_signed": -2,
+        "raw": {
+          "1": 0,
+          "-1": 2
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 315,
+        "x": 6,
+        "predicted_signed": -3,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 315,
+        "x": 7,
+        "predicted_signed": 6,
+        "observed_signed": 7,
+        "raw": {
+          "1": 7,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 400,
+        "x": 0,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 1,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 2,
+        "predicted_signed": -5,
+        "observed_signed": -5,
+        "raw": {
+          "1": 0,
+          "-1": 5
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 3,
+        "predicted_signed": 3,
+        "observed_signed": 3,
+        "raw": {
+          "1": 3,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 4,
+        "predicted_signed": -5,
+        "observed_signed": -5,
+        "raw": {
+          "1": 0,
+          "-1": 5
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 5,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 6,
+        "predicted_signed": 5,
+        "observed_signed": 5,
+        "raw": {
+          "1": 5,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 7,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      }
+    ]
+  },
+  "A-13": {
+    "group": "A-13",
+    "isolated_drum": "front",
+    "evjson": "A-13-events.evjson",
+    "isolated_photo": "A-13-isolation.png",
+    "encoder_readings": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        80,
+        2,
+        -1
+      ],
+      [
+        210,
+        3,
+        -2
+      ],
+      [
+        315,
+        1,
+        -3
+      ],
+      [
+        400,
+        0,
+        1
+      ]
+    ],
+    "missing_intervals_us": [
+      [
+        210,
+        211
+      ],
+      [
+        315,
+        316
+      ]
+    ],
+    "pair_used": {
+      "front": [
+        -4,
+        -2,
+        -3,
+        -2,
+        -5,
+        -3,
+        -2,
+        -4
+      ],
+      "back": [
+        -4,
+        -6,
+        -3,
+        -5,
+        -4,
+        -2,
+        -5,
+        -3
+      ]
+    },
+    "n_coordinate_checks": 32,
+    "n_match": 16,
+    "n_conflict": 0,
+    "conflicts": [],
+    "photo_checks": [
+      {
+        "x": 1,
+        "detector_y_strip": 0,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 0,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 1,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 1,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 2,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 2,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 3,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 3,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 4,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 4,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 5,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 5,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 6,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 6,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 1,
+        "detector_y_strip": 7,
+        "code": 134,
+        "measured_tick": -2,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 1,
+        "pair_tick_here": -2,
+        "photo_matches_pair": true
+      },
+      {
+        "x": 4,
+        "detector_y_strip": 7,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 0,
+        "source_col": 4,
+        "pair_tick_here": -5,
+        "photo_matches_pair": true
+      }
+    ],
+    "grid_rows": [
+      {
+        "t": 80,
+        "x": 0,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 1,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 2,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 3,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 4,
+        "predicted_signed": 5,
+        "observed_signed": 5,
+        "raw": {
+          "1": 5,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 5,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 6,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 7,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 0,
+        "predicted_signed": 2,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 210,
+        "x": 1,
+        "predicted_signed": 0,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 210,
+        "x": 2,
+        "predicted_signed": 1,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 210,
+        "x": 3,
+        "predicted_signed": 0,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 210,
+        "x": 4,
+        "predicted_signed": -2,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 210,
+        "x": 5,
+        "predicted_signed": 1,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 210,
+        "x": 6,
+        "predicted_signed": 2,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 210,
+        "x": 7,
+        "predicted_signed": -4,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 315,
+        "x": 0,
+        "predicted_signed": -3,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 315,
+        "x": 1,
+        "predicted_signed": -1,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 315,
+        "x": 2,
+        "predicted_signed": 4,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 315,
+        "x": 3,
+        "predicted_signed": -2,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 315,
+        "x": 4,
+        "predicted_signed": 2,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 315,
+        "x": 5,
+        "predicted_signed": -3,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 315,
+        "x": 6,
+        "predicted_signed": -3,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 315,
+        "x": 7,
+        "predicted_signed": 6,
+        "observed_signed": null,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "missing_packet"
+      },
+      {
+        "t": 400,
+        "x": 0,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 1,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 2,
+        "predicted_signed": -5,
+        "observed_signed": -5,
+        "raw": {
+          "1": 0,
+          "-1": 5
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 3,
+        "predicted_signed": 3,
+        "observed_signed": 3,
+        "raw": {
+          "1": 3,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 4,
+        "predicted_signed": -5,
+        "observed_signed": -5,
+        "raw": {
+          "1": 0,
+          "-1": 5
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 5,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 6,
+        "predicted_signed": 5,
+        "observed_signed": 5,
+        "raw": {
+          "1": 5,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 7,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      }
+    ]
+  },
+  "B-21": {
+    "group": "B-21",
+    "isolated_drum": "back",
+    "evjson": "B-21-events.evjson",
+    "isolated_photo": "B-21-isolation.png",
+    "encoder_readings": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        80,
+        2,
+        -1
+      ],
+      [
+        210,
+        3,
+        -2
+      ],
+      [
+        315,
+        1,
+        -3
+      ],
+      [
+        400,
+        0,
+        1
+      ]
+    ],
+    "missing_intervals_us": [],
+    "pair_used": {
+      "front": [
+        -4,
+        -2,
+        -3,
+        -2,
+        -5,
+        -3,
+        -2,
+        -4
+      ],
+      "back": [
+        -4,
+        -6,
+        -3,
+        -5,
+        -4,
+        -2,
+        -5,
+        -3
+      ]
+    },
+    "n_coordinate_checks": 32,
+    "n_match": 32,
+    "n_conflict": 0,
+    "conflicts": [],
+    "photo_checks": [
+      {
+        "x": 0,
+        "detector_y_strip": 0,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 0,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 1,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 1,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 2,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 2,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 3,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 3,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 4,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 4,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 5,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 5,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 6,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 6,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 7,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 7,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      }
+    ],
+    "grid_rows": [
+      {
+        "t": 80,
+        "x": 0,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 1,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 2,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 3,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 4,
+        "predicted_signed": 5,
+        "observed_signed": 5,
+        "raw": {
+          "1": 5,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 5,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 6,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 7,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 0,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 1,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 2,
+        "predicted_signed": 1,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 3,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 4,
+        "predicted_signed": -2,
+        "observed_signed": -2,
+        "raw": {
+          "1": 0,
+          "-1": 2
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 5,
+        "predicted_signed": 1,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 6,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 7,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 0,
+        "predicted_signed": -3,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 1,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 2,
+        "predicted_signed": 4,
+        "observed_signed": 4,
+        "raw": {
+          "1": 4,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 3,
+        "predicted_signed": -2,
+        "observed_signed": -2,
+        "raw": {
+          "1": 0,
+          "-1": 2
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 4,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 5,
+        "predicted_signed": -3,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 6,
+        "predicted_signed": -3,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 7,
+        "predicted_signed": 6,
+        "observed_signed": 6,
+        "raw": {
+          "1": 6,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 0,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 1,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 2,
+        "predicted_signed": -5,
+        "observed_signed": -5,
+        "raw": {
+          "1": 0,
+          "-1": 5
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 3,
+        "predicted_signed": 3,
+        "observed_signed": 3,
+        "raw": {
+          "1": 3,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 4,
+        "predicted_signed": -5,
+        "observed_signed": -5,
+        "raw": {
+          "1": 0,
+          "-1": 5
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 5,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 6,
+        "predicted_signed": 5,
+        "observed_signed": 5,
+        "raw": {
+          "1": 5,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 7,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      }
+    ]
+  },
+  "B-22": {
+    "group": "B-22",
+    "isolated_drum": "back",
+    "evjson": "B-22-events.evjson",
+    "isolated_photo": "B-22-isolation.png",
+    "encoder_readings": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        80,
+        2,
+        -1
+      ],
+      [
+        210,
+        3,
+        -2
+      ],
+      [
+        315,
+        1,
+        -3
+      ],
+      [
+        400,
+        0,
+        1
+      ]
+    ],
+    "missing_intervals_us": [],
+    "pair_used": {
+      "front": [
+        -4,
+        -2,
+        -3,
+        -2,
+        -5,
+        -3,
+        -2,
+        -4
+      ],
+      "back": [
+        -4,
+        -6,
+        -3,
+        -5,
+        -4,
+        -2,
+        -5,
+        -3
+      ]
+    },
+    "n_coordinate_checks": 32,
+    "n_match": 16,
+    "n_conflict": 16,
+    "conflicts": [
+      {
+        "t_us": 210,
+        "x": 0,
+        "y": 3,
+        "predicted_signed_ticks": 2,
+        "predicted_crossings": 2,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 1,
+        "observed_raw_polarity_counts": {
+          "1": 1,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 1,
+        "y": 3,
+        "predicted_signed_ticks": 0,
+        "predicted_crossings": 0,
+        "predicted_polarity": 0,
+        "observed_signed_sum": 1,
+        "observed_raw_polarity_counts": {
+          "1": 1,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 2,
+        "y": 3,
+        "predicted_signed_ticks": 1,
+        "predicted_crossings": 1,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 0,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 3,
+        "y": 3,
+        "predicted_signed_ticks": 0,
+        "predicted_crossings": 0,
+        "predicted_polarity": 0,
+        "observed_signed_sum": 1,
+        "observed_raw_polarity_counts": {
+          "1": 1,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 4,
+        "y": 3,
+        "predicted_signed_ticks": -2,
+        "predicted_crossings": 2,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -3,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 3
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 5,
+        "y": 3,
+        "predicted_signed_ticks": 1,
+        "predicted_crossings": 1,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 2,
+        "observed_raw_polarity_counts": {
+          "1": 2,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 6,
+        "y": 3,
+        "predicted_signed_ticks": 2,
+        "predicted_crossings": 2,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 1,
+        "observed_raw_polarity_counts": {
+          "1": 1,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 210,
+        "x": 7,
+        "y": 3,
+        "predicted_signed_ticks": -4,
+        "predicted_crossings": 4,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -3,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 3
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 400,
+        "x": 0,
+        "y": 3,
+        "predicted_signed_ticks": 2,
+        "predicted_crossings": 2,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 3,
+        "observed_raw_polarity_counts": {
+          "1": 3,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 400,
+        "x": 1,
+        "y": 3,
+        "predicted_signed_ticks": 2,
+        "predicted_crossings": 2,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 1,
+        "observed_raw_polarity_counts": {
+          "1": 1,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 400,
+        "x": 2,
+        "y": 3,
+        "predicted_signed_ticks": -5,
+        "predicted_crossings": 5,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -4,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 4
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 400,
+        "x": 3,
+        "y": 3,
+        "predicted_signed_ticks": 3,
+        "predicted_crossings": 3,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 2,
+        "observed_raw_polarity_counts": {
+          "1": 2,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 400,
+        "x": 4,
+        "y": 3,
+        "predicted_signed_ticks": -5,
+        "predicted_crossings": 5,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -4,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 4
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 400,
+        "x": 5,
+        "y": 3,
+        "predicted_signed_ticks": 2,
+        "predicted_crossings": 2,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 1,
+        "observed_raw_polarity_counts": {
+          "1": 1,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 400,
+        "x": 6,
+        "y": 3,
+        "predicted_signed_ticks": 5,
+        "predicted_crossings": 5,
+        "predicted_polarity": 1,
+        "observed_signed_sum": 6,
+        "observed_raw_polarity_counts": {
+          "1": 6,
+          "-1": 0
+        },
+        "event_file": "B-22-events.evjson"
+      },
+      {
+        "t_us": 400,
+        "x": 7,
+        "y": 3,
+        "predicted_signed_ticks": -4,
+        "predicted_crossings": 4,
+        "predicted_polarity": -1,
+        "observed_signed_sum": -5,
+        "observed_raw_polarity_counts": {
+          "1": 0,
+          "-1": 5
+        },
+        "event_file": "B-22-events.evjson"
+      }
+    ],
+    "photo_checks": [
+      {
+        "x": 0,
+        "detector_y_strip": 0,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 0,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 1,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 1,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 2,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 2,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 3,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 3,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 4,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 4,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 5,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 5,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 6,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 6,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 0,
+        "detector_y_strip": 7,
+        "code": 90,
+        "measured_tick": -4,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 7,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      },
+      {
+        "x": 3,
+        "detector_y_strip": 7,
+        "code": 74,
+        "measured_tick": -5,
+        "photo_phase_row": 0,
+        "phase_time": 0,
+        "disp": 1,
+        "source_col": 2,
+        "pair_tick_here": -3,
+        "photo_matches_pair": false
+      }
+    ],
+    "grid_rows": [
+      {
+        "t": 80,
+        "x": 0,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 1,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 2,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 3,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 4,
+        "predicted_signed": 5,
+        "observed_signed": 5,
+        "raw": {
+          "1": 5,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 5,
+        "predicted_signed": 0,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 6,
+        "predicted_signed": -4,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "match"
+      },
+      {
+        "t": 80,
+        "x": 7,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 210,
+        "x": 0,
+        "predicted_signed": 2,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 1,
+        "predicted_signed": 0,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 2,
+        "predicted_signed": 1,
+        "observed_signed": 0,
+        "raw": {
+          "1": 0,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 3,
+        "predicted_signed": 0,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 4,
+        "predicted_signed": -2,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 5,
+        "predicted_signed": 1,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 6,
+        "predicted_signed": 2,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 210,
+        "x": 7,
+        "predicted_signed": -4,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 315,
+        "x": 0,
+        "predicted_signed": -3,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 1,
+        "predicted_signed": -1,
+        "observed_signed": -1,
+        "raw": {
+          "1": 0,
+          "-1": 1
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 2,
+        "predicted_signed": 4,
+        "observed_signed": 4,
+        "raw": {
+          "1": 4,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 3,
+        "predicted_signed": -2,
+        "observed_signed": -2,
+        "raw": {
+          "1": 0,
+          "-1": 2
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 4,
+        "predicted_signed": 2,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 5,
+        "predicted_signed": -3,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 6,
+        "predicted_signed": -3,
+        "observed_signed": -3,
+        "raw": {
+          "1": 0,
+          "-1": 3
+        },
+        "status": "match"
+      },
+      {
+        "t": 315,
+        "x": 7,
+        "predicted_signed": 6,
+        "observed_signed": 6,
+        "raw": {
+          "1": 6,
+          "-1": 0
+        },
+        "status": "match"
+      },
+      {
+        "t": 400,
+        "x": 0,
+        "predicted_signed": 2,
+        "observed_signed": 3,
+        "raw": {
+          "1": 3,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 400,
+        "x": 1,
+        "predicted_signed": 2,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 400,
+        "x": 2,
+        "predicted_signed": -5,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 400,
+        "x": 3,
+        "predicted_signed": 3,
+        "observed_signed": 2,
+        "raw": {
+          "1": 2,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 400,
+        "x": 4,
+        "predicted_signed": -5,
+        "observed_signed": -4,
+        "raw": {
+          "1": 0,
+          "-1": 4
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 400,
+        "x": 5,
+        "predicted_signed": 2,
+        "observed_signed": 1,
+        "raw": {
+          "1": 1,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 400,
+        "x": 6,
+        "predicted_signed": 5,
+        "observed_signed": 6,
+        "raw": {
+          "1": 6,
+          "-1": 0
+        },
+        "status": "CONFLICT"
+      },
+      {
+        "t": 400,
+        "x": 7,
+        "predicted_signed": -4,
+        "observed_signed": -5,
+        "raw": {
+          "1": 0,
+          "-1": 5
+        },
+        "status": "CONFLICT"
+      }
+    ]
+  }
+}
